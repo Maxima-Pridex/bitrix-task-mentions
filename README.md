@@ -17,7 +17,7 @@
 
 ## Установка и обновление (стандартная BitrixVM, Linux)
 
-Для **первой установки и любого обновления** используется одна и та же команда из шага 1. Шаги 2–4 нужны только при первой установке (или если позже изменились настройки nginx). Ниже показаны стандартные пути BitrixVM: корень сайта — `/home/bitrix/www`, пользователь сайта — `bitrix`, источник — ветка `main` репозитория `avmaksimov/bitrix-task-mentions`.
+Для **первой установки и любого обновления** используется одна и та же команда из шага 1. Шаги 2–4 нужны только при первой установке (или если позже изменились настройки nginx). Ниже показаны стандартные пути BitrixVM: корень сайта — `/home/bitrix/www`, пользователь сайта — `bitrix`, источник — ветка `main` репозитория `Maxima-Pridex/bitrix-task-mentions`.
 
 ### 1. Скачать и распаковать (установка и обновление)
 
@@ -30,7 +30,7 @@
   trap 'rm -rf -- "$tmp_dir"' EXIT
 
   curl -fL --retry 2 -o "$tmp_dir/source.tar.gz" \
-    https://github.com/avmaksimov/bitrix-task-mentions/archive/refs/heads/main.tar.gz
+    https://github.com/Maxima-Pridex/bitrix-task-mentions/archive/refs/heads/main.tar.gz
 
   tar -xzf "$tmp_dir/source.tar.gz" -C "$tmp_dir" \
     bitrix-task-mentions-main/local/modules/maximapridex.taskmentions
@@ -137,3 +137,5 @@ sudo systemctl reload nginx
 Доступность события и формат полей чата зависят от версии коробки. Одновременные изменения участников задачи могут конфликтовать; ошибки изменения задачи не должны мешать отправке сообщения. Пользователи без права редактировать участников не смогут автоматически добавить упомянутого сотрудника.
 
 Лицензия: [MIT](LICENSE).
+
+«Максима Прайдекс» - бренд ООО «МТГ. Бизнес-решения».

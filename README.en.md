@@ -17,7 +17,7 @@ A free local module for **self-hosted Bitrix24**. When a user is `@mentioned` in
 
 ## Installation and updates (standard BitrixVM, Linux)
 
-The **same command in step 1** is used both for initial installation and subsequent updates. Steps 2–4 are needed only for the initial installation (or if your nginx configuration changes later). These instructions assume the standard BitrixVM paths: document root `/home/bitrix/www`, site account `bitrix`, and the `main` branch of the GitHub repository `avmaksimov/bitrix-task-mentions`.
+The **same command in step 1** is used both for initial installation and subsequent updates. Steps 2–4 are needed only for the initial installation (or if your nginx configuration changes later). These instructions assume the standard BitrixVM paths: document root `/home/bitrix/www`, site account `bitrix`, and the `main` branch of the GitHub repository `Maxima-Pridex/bitrix-task-mentions`.
 
 ### 1. Download and extract (installation and updates)
 
@@ -30,7 +30,7 @@ Connect over SSH. Run these commands as `root` or with `sudo` access:
   trap 'rm -rf -- "$tmp_dir"' EXIT
 
   curl -fL --retry 2 -o "$tmp_dir/source.tar.gz" \
-    https://github.com/avmaksimov/bitrix-task-mentions/archive/refs/heads/main.tar.gz
+    https://github.com/Maxima-Pridex/bitrix-task-mentions/archive/refs/heads/main.tar.gz
 
   tar -xzf "$tmp_dir/source.tar.gz" -C "$tmp_dir" \
     bitrix-task-mentions-main/local/modules/maximapridex.taskmentions
@@ -137,3 +137,5 @@ Uninstall the module through the Bitrix24 interface first, which unregisters its
 Availability and payload of task-chat events vary by self-hosted Bitrix24 version. Concurrent participant updates may conflict. Errors updating the task should not prevent chat messages from being sent. Users without permission to edit task participants cannot add users automatically.
 
 License: [MIT](LICENSE).
+
+Maxima Pridex is a brand of MTG. Business Solutions.

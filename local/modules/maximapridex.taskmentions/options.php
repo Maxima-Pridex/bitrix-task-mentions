@@ -83,7 +83,7 @@ $tabControl = new CAdminTabControl('maximapridex_taskmentions_tab', $tabs);
         <td colspan="2" style="padding-top: 12px; padding-bottom: 12px;">
             <strong><?=htmlspecialcharsbx(Loc::getMessage('MP_TM_REPOSITORY'))?></strong>
             <div style="margin-top: 12px;">
-                <a href="https://github.com/avmaksimov/bitrix-task-mentions" target="_blank" rel="noopener noreferrer">https://github.com/avmaksimov/bitrix-task-mentions</a>
+                <a href="https://github.com/Maxima-Pridex/bitrix-task-mentions" target="_blank" rel="noopener noreferrer">https://github.com/Maxima-Pridex/bitrix-task-mentions</a>
                 <div style="margin-top: 10px; color: #777; font-size: 12px;">
                     <?=htmlspecialcharsbx(Loc::getMessage('MP_TM_VERSION'))?>: <?=htmlspecialcharsbx($moduleVersion)?>
                 </div>
